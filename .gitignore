@@ -1,0 +1,6 @@
+node_modules/
+credentials.json
+session/
+state.json
+.env
+.wwebjs_cache/
